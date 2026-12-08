@@ -1,0 +1,22 @@
+# Keep research data and results out of the code repository.
+/cohorts/
+/inputs/
+/outputs/
+/outputs_scoring_macro_F1/
+/Archived_Benchmark_Materials/
+*.csv
+*.tsv
+*.feather
+*.arrow
+*.parquet
+*.numbers
+*.xlsx
+*.xls
+*.pkl
+*.joblib
+
+# Local metadata and generated caches.
+.DS_Store
+.Rhistory
+__pycache__/
+/.codex/
